@@ -1,6 +1,6 @@
 # Diffusion Blind Spots
 
-Where does a fast, modern text-to-image model still fail? This project probes [FLUX.2-klein-4B](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B) with targeted prompts and records each failure. It was done as a challenge set by the [Fatima Fellowship](https://www.fatimafellowship.com/).
+Where does a fast, modern text-to-image model still fail? This project probes [FLUX.2-klein-4B](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B) with targeted prompts and records each failure. It was done as a challenge set by the [Fatima Fellowship](https://fatima.institute/).
 
 **Dataset:** [ahmEdimrann/diffusion-blind-spots](https://huggingface.co/datasets/ahmEdimrann/diffusion-blind-spots) on Hugging Face
 
